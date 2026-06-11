@@ -1,0 +1,6 @@
+{
+  "name": "Saudi Plate Extractor",
+  "description": "تفريغ لوحات سيارات السعودية من التسجيلات الصوتية وتصديرها إلى إكسل",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
